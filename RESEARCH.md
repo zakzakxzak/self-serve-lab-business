@@ -6,6 +6,15 @@
 
 Each link below opens an existing example. The number is its positive feedback count. Use the task as inspiration for an original phone tool. The audience, paid extras and promotion ideas are proposals. **No earnings have been verified.**
 
+**Evidence caution** · 67 examples have fewer than ten positive ratings. Treat these as weak signals. Group closely related jobs before testing.
+
+## Two backup tests
+
+- [Markup for craft sellers](https://www.omnicalculator.com/finance/markup) · 6,166 positive ratings. Show why a $10 item sold at $15 gives 50% markup and 33.3% gross margin before other costs. Test a US$3 multi-item sheet with separate fee fields.
+- [Grade cards for teachers](https://www.omnicalculator.com/other/test-grade) · 47,381 positive ratings. Share a free 20-question score chart and test a US$3 pack for different quiz lengths. Use fictional scores only. Free substitutes are widespread.
+
+Both are backups with weaker payment evidence. Apply the same price-interest threshold below.
+
 ## First experiment · Cake pan converter
 
 Help a home baker resize a recipe in one tap. Use round pans of equal depth and the same units. Multiply each ingredient by (new diameter ÷ original diameter)². An 8-inch recipe in a 10-inch pan needs 1.5625 times the batter, so 200 g becomes 312.5 g. This does not predict baking time.
