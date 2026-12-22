@@ -21,7 +21,13 @@ Find a digital product customers can discover, buy and use without a sales call.
 | Media cleanup | Can a read-only duplicate report deliver enough value? |
 | Interactive maps | Which publishers need recurring map updates? |
 
-## 2 · Test bulk product images first
+## 2 · Validate demand before building
+
+- [x] LAB-02 · [Review payment evidence, buyer fit and distribution from zero followers](demand.md).
+- [ ] After publication approval, run two tutorial tests with a clearly priced concept and no checkout.
+- [ ] Check reach, recent seller problems and price-specific opt-ins against the [decision rule](demand.md#decision-and-handoff). Keep development on hold until reviewed.
+
+### Initial shortlist
 
 LAB-01 · December 21–22, 2026 · One research session · $0 cash budget
 
@@ -31,9 +37,11 @@ LAB-01 · December 21–22, 2026 · One research session · $0 cash budget
 | 2. [OBS toolkit](obs.md) — similar packs have prices, but plugin issues may not drive pack purchases | Demonstrate camera switching without plugins | Higher. Device setup varies. |
 | 3. [Animated charts](charts.md) — free vertical exports weaken the case for software | Show a CSV becoming a Short | Low for downloads, ongoing work to verify data rights. |
 
-The three researchers covered one market each. The playbook reviewer adapted [research instructions](AGENTS.md). The lead selected a first test. No paid demand or search volume has been verified.
+The three researchers covered one market each. The playbook reviewer adapted [research instructions](AGENTS.md). The lead selected a first test. The follow-up found self-reported competitor purchases. Demand for our offer and search volume remain unknown.
 
-- [ ] LAB-02 · Product lead · Compare 12 original images across three colors against a free resizing workflow. Include duplicate names and mixed aspect ratios.
+### Deferred prototype tasks
+
+- [ ] Product lead · Compare 12 original images across three colors against a free resizing workflow. Include duplicate names and mixed aspect ratios.
 - [ ] Preview crops and output filenames. Require zero silent overwrites, preserved color labels and untouched originals.
 - [ ] Show a five-image free export and a US$9 full-batch option. Measure interest separately from sales.
 - [ ] Test automatic checkout, delivery and refunds before taking payments.
