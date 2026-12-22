@@ -23,6 +23,28 @@ Find a digital product customers can discover, buy and use without a sales call.
 
 ## 2 · Validate demand before building
 
+- [x] LAB-03 · [Compare five self-service marketplaces](marketplaces.md). No build or paid listing.
+- [x] Check seven adjacent Etsy timeline tools for product-level reviews. Pause the wedding calculator idea.
+- [ ] Research priority now shifts to Blender. Look for specific can mockups with recent verified buyer reviews across three independent sellers before testing a pack. General studio sales alone are insufficient.
+
+### Follow-up evidence · December 22, 2026
+
+The preliminary ordering in LAB-03 was revised after inspecting individual listings. From the first ten structured results for [wedding photo timeline calculator](https://www.etsy.com/market/wedding_photo_timeline_calculator), seven were relevant schedule products. Excluded pricing, business accounting and general planning. Placement may vary and sponsored status could not be verified. This is a limited screen, not a full three-query audit.
+
+| Listing | USD asking price | Visible evidence |
+|---|---:|---|
+| [Automatic schedule](https://www.etsy.com/listing/4575567502/wedding-day-timeline-spreadsheet) | 6.99 | No item reviews |
+| [Sunset planner](https://www.etsy.com/listing/4567125975/wedding-timeline-template-wedding-day) | 7.78 | No item reviews |
+| [Photographer builder](https://www.etsy.com/listing/4583024526/wedding-photographer-timeline-builder) | 8.78 | No item reviews |
+| [Spreadsheet calculator](https://www.etsy.com/listing/4576738379/wedding-photography-timeline-calculator) | 8.99 | Shop showed zero sales |
+| [Timeline generator](https://www.etsy.com/listing/4569107072/wedding-day-timeline-generator-schedule) | 9.99 | Shop showed zero sales |
+| [Offline builder](https://www.etsy.com/listing/4642604976/wedding-day-timeline-builder-offline) | 3.90 | No item reviews |
+| [First look planner](https://www.etsy.com/listing/4640911106/focus-session-planner-pdf-timed-work) | 2.99 | Shop showed zero sales |
+
+No item reviews does not imply zero sales. Shop history cannot establish sales for a particular item. We found too little evidence to prioritize automatic scheduling.
+
+### Previous image research · on hold
+
 - [x] LAB-02 · [Review payment evidence, buyer fit and distribution from zero followers](demand.md).
 - [ ] After publication approval, run two tutorial tests with a clearly priced concept and no checkout.
 - [ ] Check reach, recent seller problems and price-specific opt-ins against the [decision rule](demand.md#decision-and-handoff). Keep development on hold until reviewed.
