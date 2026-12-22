@@ -5,8 +5,8 @@ Find a digital product customers can discover, buy and use without a sales call.
 ## 1 · Compare the candidates
 
 - [x] Identify ten ideas and check adjacent marketplace activity.
-- [ ] For each finalist, record two competing prices, a free alternative, three independent user complaints with links, and one organic discovery channel.
-- [ ] Pick the first test based on evidence of spending, ease of discovery and expected support time. Treat downloads as interest only.
+- [x] For each finalist, record two competing prices, a free alternative, three independent user complaints with links, and one organic discovery channel.
+- [x] Pick the first test based on evidence of spending, ease of discovery and expected support time. Treat downloads as interest only.
 
 | Candidate | First question to answer |
 |---|---|
@@ -21,21 +21,35 @@ Find a digital product customers can discover, buy and use without a sales call.
 | Media cleanup | Can a read-only duplicate report deliver enough value? |
 | Interactive maps | Which publishers need recurring map updates? |
 
-## 2 · First experiment — animated charts
+## 2 · Test bulk product images first
 
-- [ ] Compare Flourish and Datawrapper export options, pricing and licensing.
-- [ ] Use original or commercially reusable data to make one 15-second vertical ranking video.
-- [ ] Show the input spreadsheet, finished video and proposed $9 template pack on a free landing page.
-- [ ] Prepare a working template, sample data, usage license and short tutorial before accepting payment.
-- [ ] Test checkout, automated delivery and refund instructions as a buyer.
-- [ ] Publish three short demonstrations with distinct tracking links after approval. Skip paid ads and cold outreach.
+LAB-01 · December 21–22, 2026 · One research session · $0 cash budget
+
+| Priority and evidence | Organic discovery | Expected support burden |
+|---|---|---|
+| 1. [Bulk images](images.md) — merchants describe specific failures with paid and free tools | Show how to preserve colors in filenames | Moderate. Limit file types and test large batches locally. |
+| 2. [OBS toolkit](obs.md) — similar packs have prices, but plugin issues may not drive pack purchases | Demonstrate camera switching without plugins | Higher. Device setup varies. |
+| 3. [Animated charts](charts.md) — free vertical exports weaken the case for software | Show a CSV becoming a Short | Low for downloads, ongoing work to verify data rights. |
+
+The three researchers covered one market each. The playbook reviewer adapted [research instructions](AGENTS.md). The lead selected a first test. No paid demand or search volume has been verified.
+
+- [ ] LAB-02 · Product lead · Compare 12 original images across three colors against a free resizing workflow. Include duplicate names and mixed aspect ratios.
+- [ ] Preview crops and output filenames. Require zero silent overwrites, preserved color labels and untouched originals.
+- [ ] Show a five-image free export and a US$9 full-batch option. Measure interest separately from sales.
+- [ ] Test automatic checkout, delivery and refunds before taking payments.
+- [ ] After approval, publish a short tutorial with a tracked link. Skip paid ads and cold outreach.
+
+### Chart experiment on hold
+
+- [x] Render a 15-second vertical chart with fictional data. Run `python demo/render.py` with Pillow, DejaVu Sans and FFmpeg installed. [Source data](demo/standings.csv)
+- [ ] If revisited, check redistribution rights before packaging any real datasets.
 
 ## 3 · Decide what earns more time
 
 - [ ] Track visits, checkout starts, purchases, fees, refunds and support minutes by source.
 - [ ] Review after 100 relevant visits. With fewer visits, test a different distribution channel.
 - [ ] With zero purchases, revise the offer once. With one or two, review checkout friction. With three or more, test a second pack.
-- [ ] Verify repeat demand and positive margins before building subscription software. Template sales alone do not prove software demand.
+- [ ] Verify repeat demand and positive margins before building subscription software. One-time purchases alone do not prove software demand.
 - [ ] Record the decision, evidence and next experiment here.
 
 The price and thresholds are suggested test rules, not forecasts.
@@ -59,6 +73,6 @@ Counts are snapshots. Downloads, installations and reviews measure different thi
 
 ## After validation
 
-- [ ] Use the [Agent Playbook](https://github.com/zakzakxzak/agent-playbook) task brief and handoff for the first build.
+- [x] Use the [Agent Playbook](https://github.com/zakzakxzak/agent-playbook) task brief and handoff for the initial research round.
 - [ ] Test the smallest useful product from discovery through purchase and delivery without a sales call.
 - [ ] Track net cash flow and support time monthly before expanding to a second product.
