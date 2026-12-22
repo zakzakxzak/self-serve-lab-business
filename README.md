@@ -2,13 +2,18 @@
 
 Find a digital product customers can discover, buy and use without a sales call. Start with free tools. Record expenses before committing to paid services.
 
-## Latest research · 50 opportunities
+## Latest research · 12 additional services
+
+- [x] [Compare service ideas, monthly prices and support risks](services.md).
+- [ ] Check whether merchants using a different reporting vendor repeat the same weekly edits. Keep builds paused.
+
+## Previous screen · 50 opportunities
 
 - [x] [Screen 50 distinct ideas](round4/catalog.md) across seven groups. [Download CSV](round4/ideas.csv).
 - [x] [Compare the evidence, acquisition routes and no-cost tests](round4/research.md). No product has passed a payment test.
 - [x] Check two more terrain packs for the same Godot issue. Evidence remains limited to one seller.
 - [x] [Check willingness to pay for Firefox tab verification](round4/tab-verification.md). No direct payment evidence surfaced.
-- [ ] Obtain publication approval for the free tutorial and US$9 concept test. Hold development. Keep Godot and earlier experiments paused pending independent evidence.
+Firefox verification is parked. Keep Godot and earlier experiments paused.
 
 ## 1 · Compare the candidates
 
