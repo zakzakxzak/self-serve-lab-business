@@ -7,7 +7,8 @@ Find a digital product customers can discover, buy and use without a sales call.
 - [x] [Screen 50 distinct ideas](round4/catalog.md) across seven groups. [Download CSV](round4/ideas.csv).
 - [x] [Compare the evidence, acquisition routes and no-cost tests](round4/research.md). No product has passed a payment test.
 - [x] Check two more terrain packs for the same Godot issue. Evidence remains limited to one seller.
-- [ ] Confirm independent demand for setup-ready assets before development. Keep earlier experiments paused.
+- [x] [Check willingness to pay for Firefox tab verification](round4/tab-verification.md). No direct payment evidence surfaced.
+- [ ] Obtain publication approval for the free tutorial and US$9 concept test. Hold development. Keep Godot and earlier experiments paused pending independent evidence.
 
 ## 1 · Compare the candidates
 
