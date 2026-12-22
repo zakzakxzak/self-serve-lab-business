@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en-CA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103f3b">
+<title>Seller pricing calculator · Self-Serve Lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4ec;color:#163d38;font:1rem/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:990px;margin:auto;padding:clamp(14px,4vw,40px)}
+header,.bar,.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{font:bold .82rem monospace;letter-spacing:.06em;padding-bottom:16px;border-bottom:1px solid #adc1b6}
+header span{background:#dcead9;padding:5px 11px;border-radius:30px}
+h1{font:500 clamp(2.2rem,6vw,4rem)/1.08 Georgia,serif;letter-spacing:-.04em;margin:24px 0 10px}
+p{margin:0 0 14px}
+.grid{display:grid;gap:18px;align-items:start;margin:18px 0}
+.card{padding:clamp(14px,3vw,25px);background:white;border:1px solid #d7dfd4;border-radius:18px;min-width:0}
+#outputs{background:#103f3b;color:#fff;border:none}
+h2,legend{font-size:1.08rem;font-weight:700;margin:0 0 12px;padding:0}
+fieldset{border:none;margin:0;padding:0;min-width:0}
+fieldset+fieldset{margin-top:22px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
+label{font-weight:600;font-size:.9rem;display:flex;flex-direction:column;justify-content:end;gap:6px}
+input,button{font:inherit;font-size:1rem;min-height:46px;border-radius:9px;color:inherit;border:1px solid #839f93;background:white;padding:9px 10px;min-width:0}
+input{width:100%;font-weight:500;background:#fbfcf7}
+button,summary{cursor:pointer;font-weight:650}
+#example{background:#174e44;color:white}
+:focus-visible{outline:3px solid #d37023;outline-offset:3px}
+[aria-invalid=true]{border:2px solid #a53225;background:#fff3ef}
+#error{color:#ffdcab;font-weight:600}
+#error:empty{display:none}
+#contribution{display:block;font:normal clamp(2.4rem,7vw,3.6rem)/1.2 Georgia,serif;color:#ddf794;overflow-wrap:anywhere}
+#contribution.loss{color:#ffc39e}
+#outputs p{font-size:.94rem}
+.line{padding:12px 0;border-bottom:1px solid #46706b}
+strong{font-size:1.12rem;overflow-wrap:anywhere}
+.highlight{background:#ddf794;color:#103f3b;padding:13px;border:0;border-radius:10px;margin:10px 0;gap:4px}
+small{display:block;font-size:.85rem;line-height:1.5}
+details{border-top:1px solid #b8c9bc;padding:14px 0}
+summary{padding:8px 0}
+@media(min-width:750px){.grid{grid-template-columns:1fr 1fr}.card:first-child{order:2;position:sticky;top:14px}}
+@media(max-width:340px){label{font-size:.82rem}}
+</style>
+<main>
+<header>SELF-SERVE LAB <span>CAD / ITEM</span></header>
+<h1>Price your next sale</h1>
+<p>See what’s left after a discount, delivery and transaction fees.</p>
+<div class="bar"><button id="example" type="button">Load example</button><button id="reset" type="button">Reset</button></div>
+<div class="grid">
+<section class="card" id="outputs" aria-label="Pricing estimate" aria-live="polite" aria-atomic="true">
+<h2>Contribution per sale</h2>
+<div id="error"></div>
+<strong id="contribution">—</strong>
+<p id="hint"></p>
+<div class="line">After discount <strong id="net">—</strong></div>
+<div class="line">Transaction fees <strong id="fees">—</strong></div>
+<div class="line">Contribution margin <strong id="margin">—</strong></div>
+<div class="line">Break-even list price <strong id="breakEven">—</strong></div>
+<div class="line highlight"><span id="goal">Target list price</span><strong id="targetPrice">—</strong></div>
+<small>Both list prices include room for your discount. Contribution still needs to cover overhead and taxes.</small>
+</section>
+<section class="card" id="inputs" aria-label="Sale assumptions">
+<fieldset><legend>Your offer</legend><div class="fields">
+<label>List price ($)<input id="price" inputmode="decimal" value="25"></label>
+<label>Discount (%)<input id="discount" inputmode="decimal" value="10"></label>
+</div></fieldset>
+<fieldset><legend>Costs per item</legend><div class="fields">
+<label>Unit cost incl. labour ($)<input id="cost" inputmode="decimal" value="10"></label>
+<label>Packaging ($)<input id="packaging" inputmode="decimal" value="1"></label>
+<label>Shipping you pay ($)<input id="shipping" inputmode="decimal" value="2"></label>
+<label>Fixed fee ($)<input id="fixed" inputmode="decimal" value="0.30"></label>
+<label>Transaction fee (%)<input id="fee" inputmode="decimal" value="3"></label>
+<label>Target margin (%)<input id="target" inputmode="decimal" value="25"></label>
+</div></fieldset>
+<p style="margin:18px 0 0"><small>Use up to two decimal places. Enter 0 for any cost that doesn’t apply. For a multi-item order, split shipping and fixed fees across items.</small></p>
+<a href="#outputs" style="display:block;color:#165d52;padding-top:14px;font-weight:bold">See results ↑</a>
+</section>
+</div>
+<details><summary>How the estimate works</summary>
+<p>Multiply list price by the fraction left after discount. Subtract the percentage fee on this amount, the fixed fee, unit cost, packaging and shipping. Divide the remaining contribution by discounted revenue to get the margin.</p>
+<p>For a target price, divide all dollar costs including the fixed fee by (1 − discount) × (1 − fee rate − target margin). Use decimal rates and set the target to zero for break-even. With no dollar costs the price floor is $0.00. A margin requires a positive sale.</p>
+<p>Calculations keep fractional cents until display. Price floors round up to the next whole cent when needed. Your processor may round each fee separately. This estimate excludes sales tax, returns and buyer-paid shipping.</p>
+</details>
+<small>Works offline. Nothing is sent or saved by this calculator.</small>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const fields=Array.from(document.querySelectorAll('input'));
+const money=new Intl.NumberFormat('en-CA',{style:'currency',currency:'CAD'});
+const dollars=cents=>money.format(Number(cents)/100);
+const outputs=['contribution','margin','net','fees','breakEven','targetPrice'];
+const scale=10000n; // percentage inputs in hundredths of a percent
+function calculate(){
+  const values={};
+  let error='';
+  for(const field of fields){
+    const raw=field.value.trim().replace(',','.');
+    const [whole,fraction='']=raw.split('.');
+    const valid=/^(?:\d{1,7}(?:\.\d{0,2})?|\.\d{1,2})$/.test(raw);
+    const n=valid?BigInt(whole+fraction.padEnd(2,'0')):0n;
+    let notice='';
+    if(!valid)notice='Use a number from 0 to 9999999.99 with up to two decimals.';
+    else if(field.id==='price'&&n===0n)notice='Enter a positive list price.';
+    else if(['discount','fee','target'].includes(field.id)&&n>=scale)notice='Enter a percentage under 100.';
+    field.setAttribute('aria-invalid',String(Boolean(notice)));
+    if(notice&&!error)error=field.labels[0].textContent+' — '+notice;
+    values[field.id]=n;
+  }
+  const {price,discount,cost,packaging,shipping,fixed,fee,target}=values;
+  if(!error&&fee+target>=scale){
+    error='Transaction fee and target margin must add up to less than 100%.';
+    get('target').setAttribute('aria-invalid','true');
+  }
+  get('error').textContent=error;
+  get('goal').textContent='Target list price';
+  if(error){
+    outputs.forEach(id=>get(id).textContent='—');
+    get('hint').textContent='';
+    return;
+  }
+  const retained=scale-discount;
+  const expenses=cost+packaging+shipping+fixed;
+  const base=scale*scale;
+  const net=price*retained;
+  const gain=net*(scale-fee)-expenses*base;
+  function floorPrice(rate){
+    const divisor=retained*(scale-fee-rate);
+    return (expenses*base+divisor-1n)/divisor;
+  }
+  const goal=floorPrice(target);
+  const max=BigInt(Number.MAX_SAFE_INTEGER)/2n;
+  if(goal>max){
+    get('error').textContent='Estimated price too large. Reduce costs or percentage rates.';
+    outputs.forEach(id=>get(id).textContent='—');
+    get('hint').textContent='';
+    return;
+  }
+  get('net').textContent=dollars(Number(net)/Number(scale));
+  get('fees').textContent=dollars(Number(net*fee+fixed*base)/Number(base));
+  get('contribution').textContent=dollars(Number(gain)/Number(base));
+  get('contribution').classList.toggle('loss',gain<0n);
+  get('hint').textContent=gain<0n?'Below break-even. Each sale costs you money.':price<goal?'Above or at break-even, below your target.':'Your list price meets your target.';
+  get('margin').textContent=(100*Number(gain)/Number(net*scale)).toFixed(2)+'%';
+  get('breakEven').textContent=dollars(floorPrice(0n));
+  get('goal').textContent='List price for '+Number(target)/100+'% margin';
+  get('targetPrice').textContent=dollars(goal);
+}
+get('example').onclick=()=>{for(const field of fields)field.value=field.defaultValue;calculate()};
+get('reset').onclick=()=>{for(const field of fields)field.value=({price:'1',target:'25'})[field.id]||'0';calculate()};
+get('inputs').oninput=calculate;
+calculate();
+</script></html>
