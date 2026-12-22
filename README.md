@@ -2,11 +2,23 @@
 
 **Home**　 [Research](RESEARCH.md)　 [Services](services.md)　 [Previous screen](round4/catalog.md)
 
-## Phone-only research · $0 upfront
+## Start here · Product 01 · Canada
+
+**Repo-only development.** No storefront or public campaign. The owner manages the business by phone. Current priority is the seller pricing test. Older checklists below are historical.
+
+1. [Business plan and numbered queue](PLAN.md) · [Seller evidence](SELLER-RESEARCH.md)
+2. [Canadian accounts and sign-ins](ACCOUNTS.md) · No passwords or IDs in GitHub.
+3. [Free calculator source](seller.html) · [Download pricing workbook](pricing.xlsx) · Use the file download button. The first sheet has instructions.
+4. [Draft launch materials](LAUNCH.md) · [Phone release and support checklist](OPERATIONS.md)
+5. [Resume work from the handoff](HANDOFF.md) · Use the latest checkpoint on this branch.
+
+## Research archive
+
+### Phone-only research · $0 upfront
 
 - [x] [Browse 362 software ideas by audience](RESEARCH.md#browse) with linked examples and positive rating counts. Revenue is unverified.
 - [x] [Review the first test and two backups](RESEARCH.md). For search, saved ideas and a pan-size demo, [download the HTML file](research.html) and open it in a browser that supports local scripts. GitHub previews source code. Use the Research link above for direct mobile reading.
-- [ ] Check recent evidence of repeat batch resizing before testing a paid offer. Keep Firefox parked.
+- Deferred · Bakery is second in the product queue. Firefox remains parked.
 
 Find a digital product customers can discover, buy and use without a sales call. Start with free tools. Record expenses before committing to paid services.
 
