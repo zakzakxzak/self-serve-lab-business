@@ -2,6 +2,13 @@
 
 Find a digital product customers can discover, buy and use without a sales call. Start with free tools. Record expenses before committing to paid services.
 
+## Latest research · 50 opportunities
+
+- [x] [Screen 50 distinct ideas](round4/catalog.md) across seven groups. [Download CSV](round4/ideas.csv).
+- [x] [Compare the evidence, acquisition routes and no-cost tests](round4/research.md). No product has passed a payment test.
+- [x] Check two more terrain packs for the same Godot issue. Evidence remains limited to one seller.
+- [ ] Confirm independent demand for setup-ready assets before development. Keep earlier experiments paused.
+
 ## 1 · Compare the candidates
 
 - [x] Identify ten ideas and check adjacent marketplace activity.
