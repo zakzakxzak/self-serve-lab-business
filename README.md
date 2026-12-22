@@ -1,11 +1,19 @@
 # Self-Serve Lab
 
+**Home**　 [Research](RESEARCH.md)　 [Services](services.md)　 [Previous screen](round4/catalog.md)
+
+## Phone-only research · $0 upfront
+
+- [x] [Browse 362 software ideas by audience](RESEARCH.md#browse) with linked examples and positive rating counts. Revenue is unverified.
+- [x] [Review the first test and two backups](RESEARCH.md). For search, saved ideas and a pan-size demo, [download the HTML file](research.html) and open it in a browser that supports local scripts. GitHub previews source code. Use the Research link above for direct mobile reading.
+- [ ] Check recent evidence of repeat batch resizing before testing a paid offer. Keep Firefox parked.
+
 Find a digital product customers can discover, buy and use without a sales call. Start with free tools. Record expenses before committing to paid services.
 
-## Latest research · 12 additional services
+## Previous research · 12 additional services
 
 - [x] [Compare service ideas, monthly prices and support risks](services.md).
-- [ ] Check whether merchants using a different reporting vendor repeat the same weekly edits. Keep builds paused.
+- Deferred · Check whether merchants using a different reporting vendor repeat the same weekly edits. Keep builds paused.
 
 ## Previous screen · 50 opportunities
 
